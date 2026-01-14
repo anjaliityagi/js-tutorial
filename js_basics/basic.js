@@ -1,1 +1,1 @@
-console.log("hello jS")
+console.log("hello js")
